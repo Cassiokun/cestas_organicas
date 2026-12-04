@@ -2,7 +2,6 @@
 
 Prova final de POO (FATEC Mogi das Cruzes). Backend em FastAPI, arquitetura em camadas, dados em JSON.
 
-## Como rodar
 
 ```bash
 python -m venv .venv
@@ -54,5 +53,3 @@ main.py
 4. `PATCH /assinaturas/1/status` com `{"status": "pausada"}`, depois `{"status": "ativa"}`, e repetir; a terceira pausa → **409**
 5. `GET /assinantes/1/proximas-entregas?quantidade=3` → datas das próximas entregas
 6. Parar o servidor (Ctrl+C), subir de novo e fazer `GET /assinaturas/1`: os dados continuam lá
-
-Para zerar os dados antes da apresentação, deixe `app/data/assinantes.json` e `app/data/assinaturas.json` contendo apenas `[]`.
